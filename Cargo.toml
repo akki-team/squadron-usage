@@ -1,0 +1,16 @@
+[package]
+name = "usage"
+version = "1.0.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+squadron_extension_api = { git = "https://github.com/akki-team/squadron-extensions" }
+serde_json = "1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

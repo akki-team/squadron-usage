@@ -1,0 +1,27 @@
+{
+  "id": "usage",
+  "version": "1.0.0",
+  "api": 1,
+  "squadron": ">=0.72.0",
+  "name": { "en": "Usage", "fr": "Usage" },
+  "description": {
+    "en": "See what used your tokens, across every project: per day, by source, project, model, context size and hour, and what stands out",
+    "fr": "Voir ce qui a consommé vos tokens, tous projets confondus : par jour, par source, projet, modèle, taille de contexte et heure, et ce qui ressort"
+  },
+  "logo": "logo.svg",
+  "wasm": "target/wasm32-wasip2/release/usage.wasm",
+  "permissions": { "usage": ["stats"] },
+  "contributes": {
+    "items": [
+      {
+        "slot": "menu.squadron",
+        "id": "open",
+        "label": { "en": "Usage", "fr": "Usage" },
+        "hint": { "en": "See what used your tokens, across every project", "fr": "Voir ce qui a consommé vos tokens, tous projets confondus" },
+        "icon": "logo",
+        "action": { "run": "open" }
+      }
+    ],
+    "panels": [{ "id": "main", "title": { "en": "Usage", "fr": "Usage" }, "page": "panel/index.html", "window": "maximized" }]
+  }
+}
