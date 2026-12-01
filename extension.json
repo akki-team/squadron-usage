@@ -1,6 +1,6 @@
 {
   "id": "usage",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "api": 1,
   "squadron": ">=0.72.0",
   "name": { "en": "Usage", "fr": "Usage" },
